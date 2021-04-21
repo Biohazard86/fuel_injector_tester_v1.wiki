@@ -2,8 +2,10 @@ Welcome to the fuel_injector_tester_v1 wiki!
 ![](https://i.ibb.co/VH3CSrY/1618995771602.jpg)
 
 # Arduino based fuel injector tester
-0. Introduction
+## 0. Introduction
+
 ![](https://image.made-in-china.com/43f34j00TasYtGBKIMqQ/Manually-6-Cylinders-Fuel-Injector-Cleaner-and-Tester-Machine.jpg)
+
 That machines allow us to test and clean the fuel injector of our cars and bikes (Also if you want to check the injectors of your modern mower, you can do it)
 It generate a pulse signal to open the fuel injector, when the injector is "spraying" you can see if the spray is right ir not, also you can measure the flow injector (Usually in CC/MIN) to know if you have a bad injector.
 
