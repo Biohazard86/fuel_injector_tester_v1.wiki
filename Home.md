@@ -22,9 +22,10 @@ In the ramp side of the petrol injector, we have a micro filter to prevent get d
 * Arduino board (Uno, nano,...)
 * 16x2 I2C screen
 * PCB board
-* 10k resistors
+* 10K Injector signal resistor
+* 5.1K Pull down resistors (You can use a 10K also)
 * IRL540N mosfet
-* Button
+* Buttons
 * 10K potentiometer
 * Wires
 * LiquidCrystal_I2C library ([Upload here](https://github.com/Biohazard86/fuel_injector_tester_v1/blob/main/LiquidCrystal_I2C-1.1.2.zip))
