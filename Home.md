@@ -30,7 +30,7 @@ Remember: HZ = seconds ^-1, then RPM: HZ*60
 
 * Also you can choose the **DC (Duty cycle)** this means the % that is "High". The tester never allow to go up 75-80%, it can be dangerous for the injectors
 
-* At least you can choose the **test duration** in seconds. 0 seconds means an infinite test, for example; to clean an injector.
+* At least you can choose the **T (test duration)** in seconds. 0 seconds means an infinite test, for example; to clean an injector.
 In this img you can see HZ and DC parameters.
 
 ![explain](https://i.ibb.co/KzycstT/imagen.png)
