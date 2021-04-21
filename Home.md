@@ -3,7 +3,7 @@ Welcome to the fuel_injector_tester_v1 wiki!
 
 # Arduino based fuel injector tester
 0. Introduction
-![](http://sc04.alicdn.com/kf/Ue568dc042e90418c9d374ae329e6f5d27.jpg)
+![](https://image.made-in-china.com/43f34j00TasYtGBKIMqQ/Manually-6-Cylinders-Fuel-Injector-Cleaner-and-Tester-Machine.jpg)
 That machines allow us to test and clean the fuel injector of our cars and bikes (Also if you want to check the injectors of your modern mower, you can do it)
 It generate a pulse signal to open the fuel injector, when the injector is "spraying" you can see if the spray is right ir not, also you can measure the flow injector (Usually in CC/MIN) to know if you have a bad injector.
 
@@ -11,6 +11,7 @@ Also you can clean the injectors making it spary during a "long time", with petr
 
 If your injectors are bad, maybe a solution is change the micro filters.
 In the ramp side of the petrol injector, we have a micro filter to prevent get dirty inside
+
 [Check this video.](https://www.youtube.com/watch?v=HZQ8qCjVgVE)
 
 ***
