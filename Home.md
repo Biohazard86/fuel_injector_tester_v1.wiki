@@ -11,7 +11,7 @@ Also you can clean the injectors making it spary during a "long time", with petr
 
 If your injectors are bad, maybe a solution is change the micro filters.
 In the ramp side of the petrol injector, we have a micro filter to prevent get dirty inside
-[https://www.youtube.com/watch?v=HZQ8qCjVgVE](Check this video.)
+[Check this video.](https://www.youtube.com/watch?v=HZQ8qCjVgVE)
 
 ***
 
