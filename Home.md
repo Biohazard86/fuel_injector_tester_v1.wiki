@@ -31,8 +31,10 @@ Remember: HZ = seconds ^-1, then RPM: HZ*60
 * Also you can choose the **DC (Duty cycle)** this means the % that is "High". The tester never allow to go up 75-80%, it can be dangerous for the injectors
 
 * At least you can choose the **test duration** in seconds. 0 seconds means an infinite test, for example; to clean an injector.
-In this img you can see HZ and DC parameters:
+In this img you can see HZ and DC parameters.
+
 ![explain](https://i.ibb.co/KzycstT/imagen.png)
+
 (DC about 20% in the img)
 
 When you are in the OK option, only press the yellow button (GO) and the test will start in 3 seconds.
