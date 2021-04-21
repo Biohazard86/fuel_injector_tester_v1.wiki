@@ -25,10 +25,19 @@ Then the arduino show us this menu:
 
 ![menu_img](https://i.ibb.co/pXtCVz9/1618995771615.jpg)
 
-* Where you can choose the **HZ** of the signal, this means the RPM of the "engine".
+* Where you can choose the **HZ (Pulses per second)** of the signal, this means the RPM of the "engine".
 Remember: HZ = seconds ^-1, then RPM: HZ*60
 
 * Also you can choose the **DC (Duty cycle)** this means the % that is "High". The tester never allow to go up 75-80%, it can be dangerous for the injectors
 
-In this img you can se both parameters:
+* At least you can choose the **test duration** in seconds. 0 seconds means an infinite test, for example; to clean an injector.
+In this img you can see HZ and DC parameters:
 ![explain](https://i.ibb.co/KzycstT/imagen.png)
+(DC about 20% in the img)
+
+When you are in the OK option, only press the yellow button (GO) and the test will start in 3 seconds.
+![Starting_test_img](https://i.ibb.co/pj1B9fs/1618995771626.jpg)
+And the screen will show you the time of the test. (Not the remaining time). I know it's RUNNING. Only missclick during the tests.
+![running_test_img](https://i.ibb.co/48jWGyJ/1618995771638.jpg)
+A general view of the injector tester
+![injector-tester_img](https://i.ibb.co/2kN6nYM/1618995771647.jpg)
